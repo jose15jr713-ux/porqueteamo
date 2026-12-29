@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2d101f">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Tres años de una historia que quiero seguir escribiendo contigo.">
+<title>Mitzi, tres años contigo ♡</title>
+<style>
+:root{--ink:#3c1c27;--wine:#571c36;--deep:#28101e;--rose:#eac0c0;--cream:#fff6eb;--gold:#e9c78f;--muted:#805b5e;--serif:Georgia,"Palatino Linotype",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit}
+a{color:inherit}
+.hero{position:relative;isolation:isolate;min-height:100svh;display:grid;align-items:center;justify-items:center;text-align:center;padding:7rem 1.5rem 4rem;overflow:hidden;background:radial-gradient(ellipse at 51% 16%,#77334f 0%,#481c34 38%,#25101e 82%);color:#fff1e4}
+.hero:before,.hero:after{content:"";position:absolute;inset:1.15rem;border:1px solid #e9c78f55;border-radius:140px 140px 2px 2px;pointer-events:none;z-index:-1}
+.hero:after{inset:1.55rem;border-color:#e9c78f23;border-radius:134px 134px 2px 2px}
+.top-nav{position:absolute;z-index:1;top:2.1rem;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:1.8rem;font-size:.85rem;color:#f3d9c8;letter-spacing:.04em}
+.top-nav a{text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
+.top-nav a:hover,.top-nav a:focus-visible{border-color:var(--gold)}
+.top-nav span{font-size:1.3rem;color:#e8aab1}
+.hero-inner{width:min(720px,100%);z-index:1;margin:auto}
+.overline{font-size:.82rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin:0 0 1.1rem}
+.hero h1{font:400 clamp(3.5rem,10.8vw,7.8rem)/.98 var(--serif);letter-spacing:-.065em;margin:0 0 1rem;text-wrap:balance}
+.hero h1 em{font-weight:400;color:#f4c6cb;display:block}
+.hero .sub{font:italic clamp(1.1rem,2.8vw,1.55rem)/1.6 var(--serif);max-width:37rem;margin:1.35rem auto 2.75rem;color:#f9ded2}
+.date-line{display:flex;align-items:center;justify-content:center;gap:.75rem;font-size:.78rem;letter-spacing:.14em;color:#dfbd98;text-transform:uppercase;margin-bottom:.7rem}
+.date-line:before,.date-line:after{content:"";width:2.6rem;height:1px;background:#e9c78f70}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:.65rem;max-width:540px;margin:0 auto 1.3rem}
+.count-box{background:#fff4e90a;border:1px solid #e9c78f55;border-radius:10px;padding:.65rem .25rem .55rem;backdrop-filter:blur(6px)}
+.count-number{display:block;font:400 clamp(2rem,6.5vw,3.6rem)/1.15 var(--serif);font-variant-numeric:tabular-nums;letter-spacing:-.045em}
+.count-label{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:#e7ccb7;display:block}
+.timer-caption{font-size:.9rem;color:#e2bfba;margin:0 0 2rem}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;background:#f3daca;color:#421d2b;border:1px solid #f5dfd2;padding:.8rem 1.5rem;min-height:48px;border-radius:100px;text-decoration:none;font-weight:650;transition:transform .2s,background .2s}
+.cta:hover,.cta:focus-visible{transform:translateY(-3px);background:#fff7ee}
+.cta .heart{font-size:1.25rem;line-height:1}
+.stars{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.spark{position:absolute;color:#fbd7b1;text-shadow:0 0 14px #fbd7b1;font-size:var(--size);left:var(--x);top:var(--y);opacity:var(--op);animation:twinkle var(--dur) ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.15;transform:scale(.8)}to{opacity:var(--op);transform:scale(1.15)}}
+.floating-heart{position:absolute;left:var(--x);top:var(--y);font:400 var(--size) var(--serif);color:#dba2af;opacity:.12;transform:rotate(var(--angle))}
+.section{padding:5rem 1.5rem}
+.wrap{max-width:1040px;margin:0 auto}
+.title{font:400 clamp(2.5rem,5vw,4.1rem)/1.12 var(--serif);letter-spacing:-.045em;text-align:center;margin:0 0 1rem;text-wrap:balance}
+.kicker{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:#9b5364;font-weight:700;text-align:center;margin:0 0 1rem}
+.lead{color:var(--muted);text-align:center;max-width:570px;margin:0 auto 2.5rem}
+.memory-intro{background:#fdf6ed}
+.quotes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem}
+.quote{display:flex;flex-direction:column;justify-content:center;min-height:240px;padding:2rem 1.6rem;border:1px solid #d7b8ad;background:#fffaf2;position:relative;text-align:center;border-radius:120px 120px 6px 6px}
+.quote:nth-child(2){background:#f1d5d4;border-color:#d0a9a9}
+.quote-symbol{font:italic 3.5rem/1 var(--serif);color:#b36d7c;margin:0}
+.quote p{font:italic clamp(1.15rem,2.2vw,1.5rem)/1.6 var(--serif);margin:.35rem 0 0}
+.gallery{background:#eacccc}
+.gallery .kicker{color:#71364b}
+.photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem;padding:.6rem 1rem 1rem}
+.photo{margin:0;padding:.65rem .65rem 1rem;background:#fff9f0;border:1px solid #ffffffa0;box-shadow:0 10px 22px #5e263322;transform:rotate(var(--rotation));transition:transform .2s}
+.photo:nth-child(3n+1){--rotation:-2deg}.photo:nth-child(3n+2){--rotation:1.5deg}.photo:nth-child(3n+3){--rotation:-.8deg}
+.photo:hover{transform:rotate(0deg) translateY(-4px)}
+.photo img,.placeholder{width:100%;aspect-ratio:4/5;display:block;object-fit:cover;background:#c0848f}
+.photo img{cursor:zoom-in;aspect-ratio:3/4;object-fit:contain;background:#f8ece0}
+.placeholder{display:grid;place-content:center;text-align:center;padding:1.1rem;background:radial-gradient(ellipse at 30% 20%,#dba3ae,#9b5064);color:#fff6ed}
+.placeholder span{font:400 4rem/1 var(--serif);opacity:.8}
+.placeholder p{font:italic 1.05rem var(--serif);margin:1rem 0 0}
+figcaption{font:italic 1rem/1.3 var(--serif);text-align:center;padding-top:.9rem;color:#71364b}
+.letter-section{background:#321321;color:#fff0e6;text-align:center;overflow:hidden;position:relative}
+.letter-section .kicker{color:var(--gold)}
+.letter-section .lead{color:#e4b8bb}
+.envelope{margin:2.3rem auto 1rem;width:min(330px,100%);height:200px;position:relative;background:#d6a1a4;border-radius:5px 5px 12px 12px;box-shadow:0 17px 30px #14071266;overflow:hidden}
+.envelope:before,.envelope:after{position:absolute;content:"";inset:0}
+.envelope:before{background:#bb7b87;clip-path:polygon(0 0,50% 70%,100% 0)}
+.envelope:after{background:#e8beb9;clip-path:polygon(0 100%,0 26%,50% 70%,100% 26%,100% 100%)}
+.seal{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-20%);height:3.5rem;width:3.5rem;border-radius:50%;display:grid;place-items:center;font:2.1rem var(--serif);background:#822c48;color:#f8d6c3;border:3px double #e5ac9d;box-shadow:0 4px 10px #55152e6b}
+.unlock{border:1px solid #d3a6a0;border-radius:100px;color:#2f1523;background:#f2d6c6;padding:.8rem 1.5rem;font-weight:700;cursor:pointer;min-height:48px}
+.unlock[disabled]{cursor:not-allowed;background:transparent;color:#e9c2bf}
+.unlock:enabled:hover{background:#fff4e7}
+.lock-hint{font-size:.9rem;color:#e9bfbc;margin:.85rem auto 0}
+.letter-sheet{max-width:680px;margin:2.4rem auto 0;background:#fff9ee;color:#4b2430;padding:clamp(1.4rem,5vw,3.7rem);text-align:left;border-radius:6px;box-shadow:0 12px 30px #0d010833;border:1px solid #f0ddc6}
+.letter-sheet h3{font:italic 2.5rem/1.2 var(--serif);margin:0 0 1.4rem;color:#782e49}
+.letter-sheet p{font:400 1.12rem/1.85 var(--serif);margin:0 0 1.25rem}
+.letter-sheet .signature{font:italic 1.5rem/1.45 var(--serif);color:#983e5c;margin:1.6rem 0 0}
+.letter-sheet[hidden]{display:none}
+.footer{text-align:center;padding:2.1rem 1.4rem;background:#26101c;color:#e8c5c8;font-size:.9rem}
+.footer span{display:block;color:var(--gold);font:italic 1.4rem var(--serif);margin-bottom:.35rem}
+#lightbox{border:0;background:transparent;padding:0;max-width:95vw;max-height:93vh;color:white;overflow:visible;box-shadow:none}
+#lightbox::backdrop{background:#210d18e8}
+#lightbox img{max-height:83vh;max-width:90vw;width:auto;display:block;border-radius:7px;object-fit:contain}
+#lightbox button{position:absolute;right:0;top:-44px;background:#fff0e9;border:0;border-radius:100px;padding:.4rem 1rem;color:#321321;cursor:pointer}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:8;overflow:hidden}
+.petal{position:absolute;left:var(--left);top:-8vh;width:var(--w);height:var(--w);background:var(--color);opacity:.9;border-radius:70% 35% 70% 30%;animation:fall var(--time) ease-in forwards;animation-delay:var(--delay)}
+@keyframes fall{to{transform:translate(var(--drift),112vh) rotate(480deg);opacity:0}}
+@media(max-width:720px){.hero{padding:6.6rem 1.6rem 4rem;min-height:94svh}.top-nav{gap:1rem;top:2.2rem}.hero:before{inset:.7rem;border-radius:70px 70px 2px 2px}.hero:after{inset:1rem;border-radius:66px 66px 2px 2px}.hero h1{font-size:clamp(3.3rem,13vw,6rem)}.hero .sub{margin:1rem auto 2.1rem}.countdown{gap:.4rem}.count-label{letter-spacing:.06em}.count-box{padding:.55rem .1rem}.section{padding:3.8rem 1.25rem}.quotes{grid-template-columns:1fr;gap:.8rem}.quote{min-height:160px;padding:1.4rem 1rem;border-radius:65px 65px 5px 5px}.quote-symbol{font-size:2.55rem}.photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;padding:.4rem .3rem}.photo{padding:.4rem .4rem .7rem}.placeholder p{font-size:.9rem}.placeholder span{font-size:3rem}.footer{padding:1.8rem 1rem}}
+@media(max-width:350px){.top-nav{font-size:.73rem}.count-label{font-size:.6rem}.photos{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero" id="inicio">
+  <nav class="top-nav" aria-label="Navegación"><a href="#inicio">Nosotros</a><span aria-hidden="true">♡</span><a href="#recuerdos">Recuerdos</a><a href="#carta">Tu carta</a></nav>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="overline">29 de diciembre · Nuestro aniversario</p>
+    <h1 id="heroTitle">Mitzi,<br><em>tres años contigo.</em></h1>
+    <p class="sub">Y si volviera al primer día, volvería a elegirte a ti.</p>
+    <div class="date-line" id="dateLine">Falta para nuestros 3 años</div>
+    <div class="countdown" aria-label="Tiempo restante para el aniversario" id="countdown">
+      <div class="count-box"><span class="count-number" id="days">00</span><span class="count-label">Días</span></div>
+      <div class="count-box"><span class="count-number" id="hours">00</span><span class="count-label">Horas</span></div>
+      <div class="count-box"><span class="count-number" id="minutes">00</span><span class="count-label">Minutos</span></div>
+      <div class="count-box"><span class="count-number" id="seconds">00</span><span class="count-label">Segundos</span></div>
+    </div>
+    <p class="timer-caption" id="timerCaption">A medianoche, te espera una sorpresa hecha con amor.</p>
+    <a class="cta" href="#carta"><span class="heart" aria-hidden="true">♡</span><span id="ctaText">Tu sorpresa</span></a>
+  </div>
+</header>
+<main>
+<section class="section memory-intro" id="nosotros">
+  <div class="wrap">
+    <p class="kicker">De mí para ti</p>
+    <h2 class="title">Lo bonito de tenerte</h2>
+    <div class="quotes">
+      <article class="quote"><span class="quote-symbol" aria-hidden="true">“</span><p>Entre todas las personas del campus, y coincidir contigo fue la mejor parte</p></article>
+      <article class="quote"><span class="quote-symbol" aria-hidden="true">“</span><p>No necesito días perfectos, pero tu haces que los días que compartimos lo sean.</p></article>
+      <article class="quote"><span class="quote-symbol" aria-hidden="true">“</span><p>Tres años de nosotros y todavía me emocionó cuando te veo.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section gallery" id="recuerdos">
+  <div class="wrap">
+    <p class="kicker">Nuestro pequeño álbum</p>
+    <h2 class="title">Momentos que quiero guardar</h2>
+    <p class="lead" id="photoLead">Porque nuestro amor también está hecho de pequeños instantes.</p>
+    <div class="photos" id="photos"></div>
+  </div>
+</section>
+<section class="section letter-section" id="carta">
+  <div class="wrap">
+    <p class="kicker">Una carta para Mitzi</p>
+    <h2 class="title">Lo que quiero decirte<br>cuando sean las 12.</h2>
+    <p class="lead">Hay palabras que merecen su propio momento.</p>
+    <div class="envelope" aria-hidden="true"><div class="seal">♡</div></div>
+    <button class="unlock" id="openLetter" type="button" disabled>♡ &nbsp; La carta se abre a medianoche</button>
+    <p class="lock-hint" id="letterHint" aria-live="polite">29 de diciembre, 00:00 · Ciudad de México</p>
+    <article class="letter-sheet" id="letter" hidden>
+      <h3>Mi amor, Mitzi:</h3>
+      <p>Hoy cumplimos tres años juntos, y no quería dejar pasar este día sin recordarte lo especial que eres para mí.</p>
+      <p>Gracias por ser tú, por cada risa, cada abrazo y cada instante que hemos compartido. Me gusta pensar que, aunque el tiempo pasa, siempre podemos seguir encontrando nuevas razones para elegirnos.</p>
+      <p>No te prometo una historia perfecta, pero sí una en la que sigamos creciendo, aprendiendo y cuidando lo nuestro. Quiero que nunca olvides lo agradecido que estoy por tenerte en mi vida.</p>
+      <p>Son tres años de nuestra historia. Y si algo deseo, es que vengan muchos más, llenos de amor, complicidad y momentos que se conviertan en recuerdos.</p>
+      <p><strong>Feliz tercer aniversario, mi amor. Te amo.</strong></p>
+      <p class="signature">Siempre contigo,<br>José ♡</p>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="footer"><span>Mitzi & José ♡</span>29.12.2023 — 29.12.2026</footer>
+<dialog id="lightbox" aria-label="Fotografía de nuestro álbum"><button type="button" id="closePhoto">Cerrar ×</button><img id="bigPhoto" alt=""></dialog>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+<script src="photos.js"></script>
+<script>
+(() => {
+  const target = Date.parse('2026-12-29T00:00:00-06:00');
+  const $ = id => document.getElementById(id);
+  let unlocked = false;
+  function remaining(now) {
+    const s = Math.max(0, Math.ceil((target - now)/1000));
+    return [Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60];
+  }
+  function celebrate() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const colors=['#f0bcca','#e8c28f','#f9e4d6','#a75870'];
+    for(let i=0;i<55;i++){
+      const p=document.createElement('i');p.className='petal';
+      p.style.setProperty('--left',Math.random()*100+'%');
+      p.style.setProperty('--w',Math.random()*10+5+'px');
+      p.style.setProperty('--color',colors[i%4]);
+      p.style.setProperty('--time',3+Math.random()*3+'s');
+      p.style.setProperty('--delay',Math.random()*1.4+'s');
+      p.style.setProperty('--drift',(Math.random()-.5)*150+'px');
+      $('confetti').append(p);setTimeout(()=>p.remove(),8000);
+    }
+  }
+  function tick() {
+    const now=Date.now();
+    remaining(now).forEach((n,i)=>{$(['days','hours','minutes','seconds'][i]).textContent=String(n).padStart(2,'0')});
+    if(now>=target&&!unlocked){
+      unlocked=true;
+      $('dateLine').textContent='¡Felices tres años, mi amor!';
+      $('timerCaption').textContent='Hoy celebramos tres años de nuestra historia.';
+      $('ctaText').textContent='Abre tu carta';
+      $('openLetter').disabled=false;
+      $('openLetter').textContent='♡   Abrir mi carta';
+      $('letterHint').textContent='Ya es hora, amor. Esta carta es para ti.';
+      celebrate();
+    }
+  }
+  $('openLetter').addEventListener('click',()=>{
+    if(Date.now()<target)return;
+    $('letter').hidden=false;
+    $('openLetter').textContent='♡   Te amo, Mitzi';
+    $('letter').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+    celebrate();
+  });
+  const stars=$('stars');
+  for(let i=0;i<43;i++){
+    const s=document.createElement('span');s.className='spark';s.textContent=i%9===0?'✧':'·';
+    s.style.setProperty('--x',(7+Math.random()*86)+'%');s.style.setProperty('--y',(7+Math.random()*86)+'%');
+    s.style.setProperty('--size',(10+Math.random()*18)+'px');s.style.setProperty('--op',.2+Math.random()*.65);
+    s.style.setProperty('--dur',2+Math.random()*4+'s');stars.append(s);
+  }
+  for(let i=0;i<5;i++){
+    const s=document.createElement('span');s.className='floating-heart';s.textContent='♡';
+    s.style.setProperty('--x',[10,78,5,83,49][i]+'%');s.style.setProperty('--y',[26,19,74,72,8][i]+'%');
+    s.style.setProperty('--size',[90,65,90,120,38][i]+'px');s.style.setProperty('--angle',[-22,25,-10,15,0][i]+'deg');stars.append(s);
+  }
+  const photos=Array.isArray(window.anniversaryPhotos)?window.anniversaryPhotos:[];
+  const list=photos.length?photos:[{caption:'Nuestros recuerdos'},{caption:'Tú y yo'},{caption:'Nuestra historia'}];
+  for(const photo of list){
+    const figure=document.createElement('figure');figure.className='photo';
+    if(photo.src){
+      const img=document.createElement('img');img.src=photo.src;img.alt=photo.caption||'Una fotografía de Mitzi y José';img.loading='lazy';
+      img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','Ampliar '+img.alt);
+      function enlarge(){$('bigPhoto').src=photo.src;$('bigPhoto').alt=img.alt;$('lightbox').showModal();}
+      img.addEventListener('click',enlarge);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();enlarge();}});figure.append(img);
+    }else{
+      const placeholder=document.createElement('div');placeholder.className='placeholder';
+      const icon=document.createElement('span');icon.textContent='♡';placeholder.append(icon);
+      const p=document.createElement('p');p.textContent='Un espacio para nuestra foto';placeholder.append(p);figure.append(placeholder);
+    }
+    const caption=document.createElement('figcaption');caption.textContent=photo.caption||'Nosotros';figure.append(caption);$('photos').append(figure);
+  }
+  $('closePhoto').addEventListener('click',()=>$('lightbox').close());
+  $('lightbox').addEventListener('click',e=>{if(e.target===$('lightbox'))$('lightbox').close();});
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
